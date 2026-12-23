@@ -9,7 +9,7 @@
 
 The full paper is available in this repository:
 
-`Cloud-Mediated_File_Transfer_and_Windows_Search_revised(1).pdf`
+`Cloud-Mediated_File_Transfer_and_Windows_Search_revised.pdf`
 
 ## Abstract
 
