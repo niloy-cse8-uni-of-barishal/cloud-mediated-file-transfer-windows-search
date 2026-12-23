@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it."
+title: "Cloud-Mediated File Transfer and Windows Search: An Experimental Study of Provenance Visibility and Security Cues"
+authors:
+  - family-names: "Suter"
+    given-names: "Niloy"
+    affiliation: "Department of Computer Science and Engineering, University of Barishal, Bangladesh"
+version: "1.0"
+date-released: "2026-12-23"
+type: article
